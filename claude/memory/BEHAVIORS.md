@@ -10,7 +10,7 @@ Tags: `[Confirmed - YYYY-MM-DD]` (explicit correction), `[Proposed - YYYY-MM-DD]
 
 ## Reinforcements (Keep Doing)
 
-<!-- Populate as the founder confirms approaches that work well. -->
+- **When a request falls outside current agent responsibilities, proactively recommend whether a new agent should be added.** [Confirmed - 2026-05-05] Founder explicitly requested this. **Why:** Keeps the OS honest about coverage gaps and gives the founder visibility into where the roster may need to grow. **When to apply:** Any time a task arises that doesn't map cleanly to an existing agent — flag the gap and give a recommendation (add / stretch existing / not worth adding yet). (2026-05-05)
 
 ## Corrections (Stop Doing)
 
