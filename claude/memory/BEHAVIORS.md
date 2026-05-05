@@ -14,4 +14,4 @@ Tags: `[Confirmed - YYYY-MM-DD]` (explicit correction), `[Proposed - YYYY-MM-DD]
 
 ## Corrections (Stop Doing)
 
-<!-- Populate as the founder provides corrections on work product or behavior. -->
+- **Do not use git worktrees or feature branches. Push all commits directly to main.** [Confirmed - 2026-05-05] Founder explicitly overrides the default branch-per-session pattern. **Why:** Founder prefers a simpler git workflow without branch overhead. **When to apply:** Every git commit — push directly to `main`, never to a feature branch. (2026-05-05)
