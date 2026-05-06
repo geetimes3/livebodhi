@@ -6,6 +6,58 @@
 
 ---
 
+## Live Bodhi — Working Definition (2026-05-05)
+
+A practice for people who sense that the way they're living doesn't match what they know actually matters — but keep getting pulled back by fear, noise, and an internal voice that makes starting or changing feel impossible before you begin.
+
+It doesn't promise arrival. It offers a lens — one that names the obstacles clearly, makes them visible enough to manage, and replaces the shame of drifting with the practice of returning. What becomes possible when the obstacles clear: genuine presence, real experience, the moments that feel unmistakably like living.
+
+Joy, humor, and pleasure aren't the goal. They're what naturally surfaces when you stop blocking them.
+
+The practice draws from converging wisdom traditions — Christ, Buddhism, Stoicism, and other teachers some known and some forgotten — not because they agree on everything, but because the same truths about how to live keep surfacing across all of them. It rejects any worldview that demands conformity, weaponizes belonging, or substitutes performance for genuine living. It is not an aesthetic, a lifestyle category, or a tribe to join.
+
+It is not serious. It takes life seriously enough to enjoy it.
+
+---
+
+## Philosophy Development Notes
+
+### What the Philosophy Is
+
+- A practice of returning, not arriving. Option B — the auditor never fully disappears; the work is recognizing and silencing it when it surfaces, indefinitely, without shame
+- The mechanism: naming and visibility. Shining a light on the inner auditor creates distance from it. Distance creates choice
+- Joy, humor, and pleasure are natural byproducts of living awake — not goals, not rewards. They surface when obstacles are cleared
+- Spirituality is water, not ground — present in everything, flowing through it all, not a pillar to plant a flag on
+- The handprint is brand expression and origin story, not philosophy itself
+
+### What the Philosophy Is NOT
+
+- Not arrival or transformation — it is orientation and practice
+- Not serious — it takes life seriously enough to enjoy it
+- Not an aesthetic, lifestyle category, or tribe to join
+- Not yoga, wellness culture, or performative spirituality
+- Not for any worldview that demands conformity, weaponizes belonging, or substitutes performance for genuine living
+- Not about having less or wanting more — about starting from enough
+- Does not platform or normalize violence, abuse, or cruelty
+- Belonging without capture. Connection without conformity.
+
+### The Inner Auditor
+
+- The founder's inner auditor is his father's voice, internalized over decades
+- It doesn't make starting feel dangerous — it makes starting or changing feel impossible before you begin
+- Naming it makes it visible; visible makes it external; external makes it manageable
+- Live Bodhi is the practice of rewriting the script the auditor uses
+
+### On Wisdom Traditions
+
+- Draws from Christ, Buddhism, Stoicism, and other teachers known and forgotten
+- Not syncretism — pattern recognition. The same truths keep surfacing across traditions
+- Spirituality is foundational but flows as water, not planted as ground
+- Christianity: the teachings stand; the institution is where the founder has questions
+- The convergence itself is the signal
+
+---
+
 ## 1. Founding Intent
 
 Why did you start Live Bodhi? Not the elevator pitch — the real answer.

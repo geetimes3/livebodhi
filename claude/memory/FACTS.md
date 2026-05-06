@@ -6,7 +6,14 @@ Things the Live Bodhi OS should always remember across sessions.
 
 ## About the Founder
 
-<!-- Populate as the founder shares personal context, preferences, background, and working style. -->
+- [Auto-captured 2026-05-05] Inner auditor is his father's voice, internalized over decades — the core psychological subject of the Live Bodhi philosophy
+- [Auto-captured 2026-05-05] Spent significant time in Afghanistan and Iraq
+- [Auto-captured 2026-05-05] Wife is Thai Buddhist
+- [Auto-captured 2026-05-05] Came to faith in Christ in his late twenties
+- [Auto-captured 2026-05-05] Finds Stoic wisdom resonant but incomplete — too short on joy, humor, and pleasure
+- [Auto-captured 2026-05-05] The Life is Good brand was an early aspiration and seed of the Live Bodhi idea
+- [Auto-captured 2026-05-05] Original vision: t-shirt shop on the beach
+- [Auto-captured 2026-05-05] Philosophy pre-dates Live Bodhi as a named project by many years
 
 ---
 
