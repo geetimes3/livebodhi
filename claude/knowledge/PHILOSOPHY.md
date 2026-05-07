@@ -6,7 +6,9 @@
 
 ---
 
-## Live Bodhi — Working Definition (2026-05-05)
+## Live Bodhi — Complete Philosophy (2026-05-05)
+
+### The Working Definition
 
 A practice for people who sense that the way they're living doesn't match what they know actually matters — but keep getting pulled back by fear, noise, and an internal voice that makes starting or changing feel impossible before you begin.
 
@@ -17,6 +19,21 @@ Joy, humor, and pleasure aren't the goal. They're what naturally surfaces when y
 The practice draws from converging wisdom traditions — Christ, Buddhism, Stoicism, and other teachers some known and some forgotten — not because they agree on everything, but because the same truths about how to live keep surfacing across all of them. It rejects any worldview that demands conformity, weaponizes belonging, or substitutes performance for genuine living. It is not an aesthetic, a lifestyle category, or a tribe to join.
 
 It is not serious. It takes life seriously enough to enjoy it.
+
+### The Handprint
+
+The handprint is the brand expression of the philosophy — not the philosophy itself. Its structure reflects how orientation works in practice.
+
+| Element | Meaning |
+|---|---|
+| Palm — Orientation | Know what matters. Choose toward it. Return when you drift. Without shame. Return is not failure. It is the practice itself. |
+| Steward | Guard attention and energy |
+| Live | Act with integrity in daily reality |
+| Grow | Learn without self-attack |
+| Connect | Honest presence with others |
+| Explore | Curiosity, movement, aliveness |
+
+**On the Palm:** Orientation contains return. You don't orient once — you return to orientation continuously. They are the same act. The palm determines which direction the fingers point, how they can be articulated, and how strong or weak each finger will be in a given position. Regular return — the habit of checking orientation, noticing drift, and reorienting — is what keeps the whole hand alive and adaptive.
 
 ---
 

@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-This session articulated the working definition of Live Bodhi's philosophy and established the psychological foundation that informs all future strategic and business thinking. The founder moved from scattered philosophy fragments to a cohesive, named working definition. The session revealed that the inner auditor (his father's voice) is the central psychological subject and that Live Bodhi is fundamentally the practice of rewriting its script.
+This session articulated the complete working definition of Live Bodhi's philosophy, established the psychological foundation that informs all future strategic and business thinking, and finalized the Handprint framework as the brand expression of that philosophy. The founder moved from scattered philosophy fragments to a cohesive, named working definition, then advanced to explicit mapping of how the philosophy translates to practice through the five fingers of the handprint. The session revealed that the inner auditor (his father's voice) is the central psychological subject and that Live Bodhi is fundamentally the practice of rewriting its script.
 
 ## Background & Context
 
@@ -56,12 +56,26 @@ The founder has been developing philosophical thinking around Live Bodhi for yea
 - Both are true: it's for the founder's own life *and* generously shared
 - The Inspire→Steward swap: moved from "inspire others to live better" to "steward your own returning"
 
-### The Handprint vs. Philosophy
+### The Handprint — Brand Expression (FINALIZED)
 
-- The handprint (brand expression, origin story) is not the philosophy itself
+- The handprint is brand expression and origin story, not philosophy itself
 - Philosophy is the underlying structure; handprint is how it shows up in the world
 - The handprint carries the origin — the founder's own journey, Afghanistan, marriage, faith
 - But the philosophy itself is transferable, replicable, not tied to the founder's biography
+
+**The Five Fingers:**
+1. **Steward** — Guard attention and energy
+2. **Live** — Act with integrity in daily reality
+3. **Grow** — Learn without self-attack
+4. **Connect** — Honest presence with others
+5. **Explore** — Curiosity, movement, aliveness
+
+**The Palm — Orientation:**
+- Orientation contains return. You don't orient once — you return to orientation continuously
+- Know what matters. Choose toward it. Return when you drift. Without shame
+- Return is not failure. It is the practice itself
+- The palm determines the direction the fingers point, how they articulate, and their strength in any position
+- Regular return is the habit of checking orientation, noticing drift, and reorienting — what keeps the whole hand alive and adaptive
 
 ### Voice and Tonality
 
@@ -91,13 +105,18 @@ The founder has been developing philosophical thinking around Live Bodhi for yea
    - **Alternatives considered:** Secular framing (drop spirituality entirely); explicitly Christian framing; explicitly Buddhist framing; explicitly Stoic framing
    - **Implications:** The philosophy is for people with different belief systems — atheists, agnostics, devout Christians, Buddhists, etc. — and it works for all of them because spirituality is water, not an identity
 
+5. **Decision:** The Handprint is finalized with the Palm (Orientation) and Five Fingers (Steward, Live, Grow, Connect, Explore)
+   - **Rationale:** The handprint translates philosophy into actionable practice. The palm (orientation, return, no shame) is the foundational practice. The five fingers express what orientation looks like when lived out in specific domains: attention, integrity, learning, presence, and aliveness
+   - **Alternatives considered:** Four fingers (Steward, Live, Grow, Connect without Explore); six fingers; different naming for the fingers
+   - **Implications:** The handprint is now the brand framework. Every content piece, product feature, and community norm should express one or more fingers or reinforce the palm
+
 ## Open Questions & Future Work
 
-1. **The Five Fingers** — Do they hold given the new philosophical spine? Does Steward belong? Are there other fingers needed? This needs explicit mapping
-2. **Explore other wisdom traditions** — Beyond Christ, Buddhism, Stoicism: what about Taoism, Stoicism's predecessors, Islamic tradition, Jewish philosophy, Indigenous practices? Where else does the convergence appear?
-3. **Map the "What It's NOT" list more completely** — The session identified key rejections; there's more work to make this airtight
-4. **Begin building brand voice and content framework** — Once the philosophy spine is solid, the founder can start generating content that lives it
-5. **Founder's own practice** — The philosophy is most authentic when the founder is *practicing* it visibly. What does a year of public practice journaling look like?
+1. **Explore other wisdom traditions** — Beyond Christ, Buddhism, Stoicism: what about Taoism, Stoicism's predecessors, Islamic tradition, Jewish philosophy, Indigenous practices? Where else does the convergence appear?
+2. **Map the "What It's NOT" list more completely** — The session identified key rejections; there's more work to make this airtight
+3. **Begin building brand voice and content framework** — Now that both philosophy spine and handprint are solid, the founder can start generating content that lives it
+4. **Founder's own practice** — The philosophy is most authentic when the founder is *practicing* it visibly. What does a year of public practice journaling look like?
+5. **First business opportunity mapping** — With philosophy and handprint finalized, what business structure or offering makes sense? How do the fingers and palm show up in actual product/service design?
 
 ## Action Items
 
@@ -127,6 +146,7 @@ The founder has been developing philosophical thinking around Live Bodhi for yea
 - Life is Good brand was early aspiration and seed idea
 - Original vision was t-shirt shop on the beach
 - Philosophy pre-dates Live Bodhi naming by years
+- The Handprint is finalized: Palm (Orientation) + Five Fingers (Steward, Live, Grow, Connect, Explore)
 
 ### Stale State Detected
 
@@ -138,8 +158,8 @@ None — Priority #1 (Establish Founding Philosophy) remains active and is now m
 
 ### Files Updated
 
-- **PHILOSOPHY.md:** Updated — added working definition, philosophy development notes (what it is, what it isn't, inner auditor, wisdom traditions, voice)
-- **FACTS.md:** Updated — 8 biographical/contextual facts added to "About the Founder"
+- **PHILOSOPHY.md:** Updated — finalized complete philosophy with working definition and Handprint framework (Palm + Five Fingers with detailed explanations)
+- **FACTS.md:** Updated — 8 biographical/contextual facts added to "About the Founder" (in initial session)
 - **PRIORITIES.md:** Unchanged
 
 ### Systemic Failures
