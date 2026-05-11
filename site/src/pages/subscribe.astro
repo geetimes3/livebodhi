@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SubscribeForm from '../components/SubscribeForm.astro';
+---
+
+<BaseLayout
+  title="Subscribe"
+  description="Subscribe to Live Bodhi. One essay at a time. Ancient wisdom restated for modern life."
+>
+  <section>
+    <div class="container">
+      <SubscribeForm
+        compact
+        heading="Subscribe to Live Bodhi."
+        blurb="One essay. Delivered when it's ready, not on a schedule. No tracking, no spam. Unsubscribe in one click."
+        cta="Subscribe"
+      />
+
+      <div class="prose subscribe-page__note">
+        <hr />
+        <p class="muted">
+          You'll receive new <a href="/wisdom-restated">Wisdom Restated</a> essays in your inbox the day
+          they're published. Nothing else. If you change your mind, every email has a one-click
+          unsubscribe.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .subscribe-page__note {
+    margin-top: 4rem;
+  }
+</style>

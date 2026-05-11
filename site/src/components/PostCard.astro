@@ -1,0 +1,81 @@
+---
+interface Props {
+  href: string;
+  title: string;
+  excerpt: string;
+  date: Date;
+  hero?: boolean;
+}
+
+const { href, title, excerpt, date, hero = false } = Astro.props;
+
+const formattedDate = date.toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+---
+
+<article class={`post-card ${hero ? 'post-card--hero' : ''}`}>
+  <a href={href} class="post-card__link">
+    <span class="eyebrow">Wisdom Restated</span>
+    <h2 class="post-card__title">{title}</h2>
+    <p class="post-card__excerpt muted">{excerpt}</p>
+    <p class="post-card__meta muted">
+      <time datetime={date.toISOString()}>{formattedDate}</time>
+      <span aria-hidden="true"> &nbsp;&middot;&nbsp; </span>
+      <span class="post-card__cta">Read essay &rarr;</span>
+    </p>
+  </a>
+</article>
+
+<style>
+  .post-card {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .post-card:last-child {
+    border-bottom: 0;
+  }
+
+  .post-card--hero {
+    padding: 0;
+    border: 0;
+  }
+
+  .post-card__link {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .post-card__link:hover .post-card__title {
+    color: var(--accent);
+  }
+
+  .post-card__title {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin: 0 0 0.75rem;
+    transition: color 120ms ease;
+  }
+
+  .post-card--hero .post-card__title {
+    font-size: clamp(1.875rem, 3vw + 0.5rem, 2.5rem);
+  }
+
+  .post-card__excerpt {
+    margin: 0 0 1rem;
+  }
+
+  .post-card__meta {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    margin: 0;
+  }
+
+  .post-card__cta {
+    color: var(--accent);
+  }
+</style>

@@ -1,0 +1,94 @@
+---
+interface Props {
+  heading?: string;
+  blurb?: string;
+  cta?: string;
+  compact?: boolean;
+}
+
+const {
+  heading = 'Subscribe',
+  blurb = 'One short essay. Ancient wisdom, restated for the work of being human now.',
+  cta = 'Subscribe',
+  compact = false,
+} = Astro.props;
+---
+
+<div class={`subscribe ${compact ? 'subscribe--compact' : ''}`}>
+  <div class="subscribe__copy">
+    <h2>{heading}</h2>
+    <p class="muted">{blurb}</p>
+  </div>
+
+  {/* TODO: Wire submit handler to ConvertKit or Beehiiv API.
+      Replace the action attribute with the list endpoint and add
+      hidden fields (e.g. form_id, api_key reference) per provider docs.
+      Until then this form posts nowhere. */}
+  <form
+    class="subscribe__form"
+    action="#"
+    method="post"
+    onsubmit="event.preventDefault(); alert('Subscribe wiring not yet connected.');"
+    novalidate
+  >
+    <div class="field">
+      <label for="sub-name">First name</label>
+      <input id="sub-name" name="first_name" type="text" autocomplete="given-name" required />
+    </div>
+
+    <div class="field">
+      <label for="sub-email">Email</label>
+      <input id="sub-email" name="email" type="email" autocomplete="email" required />
+    </div>
+
+    <button type="submit">{cta}</button>
+    <p class="subscribe__fineprint muted">No spam. No tracking pixels. Unsubscribe in one click.</p>
+  </form>
+</div>
+
+<style>
+  .subscribe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .subscribe--compact {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 38rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .subscribe__copy h2 {
+    margin-top: 0;
+  }
+
+  .subscribe__form {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .subscribe--compact .subscribe__form {
+    text-align: left;
+  }
+
+  .field {
+    display: block;
+  }
+
+  .subscribe__fineprint {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    margin: 0;
+  }
+
+  @media (max-width: 720px) {
+    .subscribe {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  }
+</style>

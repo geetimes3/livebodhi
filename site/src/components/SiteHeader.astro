@@ -1,0 +1,27 @@
+---
+const { pathname } = Astro.url;
+
+const links = [
+  { href: '/wisdom-restated', label: 'Wisdom Restated' },
+  { href: '/the-handprint', label: 'The Handprint' },
+  { href: '/subscribe', label: 'Subscribe' },
+];
+
+function isCurrent(href: string): boolean {
+  if (href === '/') return pathname === '/';
+  return pathname === href || pathname.startsWith(href + '/');
+}
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__brand" href="/">Live Bodhi</a>
+    <nav class="site-nav" aria-label="Primary">
+      {links.map((link) => (
+        <a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>
+          {link.label}
+        </a>
+      ))}
+    </nav>
+  </div>
+</header>

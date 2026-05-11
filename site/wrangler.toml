@@ -1,0 +1,7 @@
+# Cloudflare Pages configuration for Live Bodhi.
+# Build command: npm run build
+# Build output directory: dist
+# Root directory: site
+name = "livebodhi"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"

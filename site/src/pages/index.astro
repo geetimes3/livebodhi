@@ -1,0 +1,117 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import SubscribeForm from '../components/SubscribeForm.astro';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+
+const latest = posts[0];
+---
+
+<BaseLayout title="Live Bodhi" description="Wisdom Restated. Ancient ideas, recontextualized for the work of being human now. Written by humans.">
+  <section class="hero">
+    <div class="container hero__inner">
+      <p class="eyebrow">Live Bodhi</p>
+      <h1 class="hero__tagline">
+        Ancient wisdom, restated for the work of being human now.
+      </h1>
+      <p class="hero__lede muted">
+        Short essays on the operating principles old enough to forget and useful enough to remember.
+        Written by a human. Curated with intention.
+      </p>
+
+      {latest && (
+        <div class="hero__latest">
+          <PostCard
+            href={`/wisdom-restated/${latest.slug}`}
+            title={latest.data.title}
+            excerpt={latest.data.excerpt}
+            date={latest.data.date}
+            hero
+          />
+        </div>
+      )}
+
+      <p class="hero__more">
+        <a href="/wisdom-restated">Read all essays &rarr;</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="handprint-teaser">
+    <div class="container prose">
+      <p class="eyebrow">The Handprint</p>
+      <h2>What the machines can't leave behind.</h2>
+      <p>
+        Anyone can produce text now. Volume is free. What is no longer free is the human mark —
+        the choice of what to say, the judgment about what matters, the willingness to stand behind it.
+        That mark is what we call <strong>The Handprint</strong>.
+      </p>
+      <p>
+        Every essay here carries one. It is the entire point.
+      </p>
+      <p>
+        <a href="/the-handprint" class="button button--ghost">Read The Handprint</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="subscribe-section">
+    <div class="container">
+      <SubscribeForm />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding-top: 5rem;
+    padding-bottom: 4rem;
+  }
+
+  .hero__inner {
+    max-width: 52rem;
+  }
+
+  .hero__tagline {
+    font-size: clamp(2rem, 4vw + 0.5rem, 3.25rem);
+    line-height: 1.1;
+    margin: 0 0 1.25rem;
+    max-width: 22ch;
+  }
+
+  .hero__lede {
+    font-size: 1.15rem;
+    max-width: 38rem;
+    margin: 0 0 3rem;
+  }
+
+  .hero__latest {
+    border-top: 1px solid var(--rule);
+    padding-top: 2.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero__more {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+
+  .hero__more a {
+    text-decoration: none;
+    color: var(--accent);
+  }
+
+  .hero__more a:hover {
+    color: var(--ink);
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding-top: 3rem; }
+    .hero__lede { font-size: 1.0625rem; margin-bottom: 2rem; }
+  }
+</style>

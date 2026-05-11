@@ -98,8 +98,39 @@ livebodhi/
 ├── bodhi-os/              — BodhiOS build artifacts (populated by CTO directives)
 ├── agents/                — BodhiOS agent definitions
 ├── claude/                — BodhiOS operating context (hierarchy, memory, knowledge, modes)
-└── docs/                  — BodhiOS methodology documentation
+├── docs/                  — BodhiOS methodology documentation
+└── site/                  — livebodhi.com Astro static site
 ```
+
+## livebodhi.com (site/)
+
+The public-facing Live Bodhi website lives in `site/`. It is an Astro static site
+deployable to Cloudflare Pages.
+
+**Local development:**
+
+```bash
+cd site
+npm install
+npm run dev          # http://localhost:4321
+```
+
+**Other scripts:**
+
+| Command | Purpose |
+|---------|---------|
+| `npm run dev` | Local dev server with hot reload |
+| `npm run build` | Static build into `site/dist/` |
+| `npm run preview` | Serve the built output locally |
+
+**Cloudflare Pages settings:**
+
+- Root directory: `site`
+- Build command: `npm run build`
+- Build output: `dist`
+
+Content lives in `site/src/content/posts/` as Markdown. Add a new file with the
+frontmatter shown in the existing posts to publish a new Wisdom Restated essay.
 
 The `agents/`, `claude/`, and `docs/` directories are owned by the Platform & Infra build track (T-412 and downstream CTO tasks). The `notes/`, `briefs/`, `onboarding/`, and `handover/` directories are owned by the engagement management track.
 

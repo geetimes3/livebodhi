@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime(),
+);
+---
+
+<BaseLayout title="Wisdom Restated" description="Short essays restating ancient wisdom for modern life. New writing from Live Bodhi.">
+  <section>
+    <div class="container prose">
+      <p class="eyebrow">Wisdom Restated</p>
+      <h1>The essays.</h1>
+      <p class="muted lede">
+        Old ideas, written down again for the people who need them now. One essay at a time. No filler.
+      </p>
+    </div>
+
+    <div class="container post-list">
+      {posts.length === 0 && (
+        <p class="muted">No essays yet. The first one is being written.</p>
+      )}
+      {posts.map((post) => (
+        <PostCard
+          href={`/wisdom-restated/${post.slug}`}
+          title={post.data.title}
+          excerpt={post.data.excerpt}
+          date={post.data.date}
+        />
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .lede {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+  }
+
+  .post-list {
+    max-width: 52rem;
+  }
+</style>

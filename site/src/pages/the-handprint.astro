@@ -1,0 +1,145 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="The Handprint"
+  description="The Handprint is the human mark on a piece of work. In an age of AI-generated everything, it is the entire point of writing."
+>
+  <section class="handprint">
+    <div class="container prose">
+      <p class="eyebrow">A short manifesto</p>
+      <h1>The Handprint.</h1>
+
+      <figure class="handprint__mark" aria-hidden="true">
+        <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" role="img">
+          <title>A simple line drawing of a human hand</title>
+          <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <!-- palm -->
+            <path d="M50 230 C 40 180, 38 140, 42 110 L 42 90 C 42 80, 56 78, 60 88 L 64 130" />
+            <!-- thumb -->
+            <path d="M42 110 C 28 100, 22 86, 30 70 C 38 58, 56 60, 62 72 L 70 96" />
+            <!-- index -->
+            <path d="M70 116 L 70 36 C 70 26, 86 26, 86 36 L 86 124" />
+            <!-- middle -->
+            <path d="M92 124 L 92 22 C 92 12, 108 12, 108 22 L 108 128" />
+            <!-- ring -->
+            <path d="M114 128 L 114 32 C 114 22, 130 22, 130 32 L 130 130" />
+            <!-- pinky -->
+            <path d="M136 130 L 136 56 C 136 48, 150 48, 150 56 L 150 138" />
+            <!-- outer hand edge -->
+            <path d="M150 138 C 158 168, 158 200, 152 230" />
+          </g>
+        </svg>
+        <figcaption class="muted">The mark a human leaves behind.</figcaption>
+      </figure>
+
+      <p class="handprint__lede">
+        Anyone can produce words now. Models will write you a thousand essays before lunch, all of them
+        coherent, all of them empty. Volume is free. The thing that is no longer free is the human mark —
+        the choice of what to say, the judgment about what matters, the willingness to put a name on it.
+      </p>
+
+      <p>
+        That mark is what we call <strong>The Handprint</strong>. It is what every piece of writing on this
+        site is built to carry. Not a style. Not a brand. A presence — the trace of a specific person
+        making specific decisions, on the record.
+      </p>
+
+      <h2>Why it matters now.</h2>
+
+      <p>
+        For most of human history, writing was rare and expensive. A scribe could only write so much in a
+        day. A printer could only press so many pages. The cost of producing a sentence was high enough
+        that the only sentences anyone wrote were the ones worth writing.
+      </p>
+
+      <p>
+        That cost has collapsed to zero. Anyone — or anything — can now flood the world with words. The
+        bottleneck has moved. It is no longer production. It is judgment. It is taste. It is the answer
+        to the question: <em>why should anyone read this instead of any of the infinite other things
+        a machine could have written?</em>
+      </p>
+
+      <p>
+        The only answer that holds up is: <strong>because a person made it.</strong> A person who chose
+        this idea over a thousand others. A person who shaped the sentences. A person whose name is on it
+        and whose reputation rises or falls with it.
+      </p>
+
+      <h2>What the Handprint is not.</h2>
+
+      <p>
+        It is not anti-AI. Machines are useful. A carpenter uses a circular saw without losing his
+        identity as a carpenter. The work that comes out of his shop is still his.
+      </p>
+
+      <p>
+        It is not stylized prose. Voice is not the Handprint — voice can be imitated. The Handprint is
+        underneath voice. It is the act of choosing, and the willingness to be responsible for the choice.
+      </p>
+
+      <p>
+        It is not a guarantee of quality. A human being can write something bad. The Handprint just means
+        someone is accountable for it. That accountability is the foundation everything else stands on.
+      </p>
+
+      <h2>The promise.</h2>
+
+      <p>
+        Every essay published under Live Bodhi is written, chosen, and stood behind by a human. Tools may
+        help. The judgment does not get outsourced. The work is what it claims to be.
+      </p>
+
+      <p>
+        That is the whole point.
+      </p>
+
+      <p class="handprint__cta">
+        <a href="/wisdom-restated" class="button">Read an essay</a>
+        <a href="/subscribe" class="button button--ghost">Get the next one</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .handprint h1 {
+    margin-bottom: 2rem;
+  }
+
+  .handprint__mark {
+    margin: 1rem 0 2.5rem;
+    text-align: center;
+  }
+
+  .handprint__mark svg {
+    width: 120px;
+    height: auto;
+    color: var(--accent);
+    opacity: 0.85;
+  }
+
+  .handprint__mark figcaption {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+  }
+
+  .handprint__lede {
+    font-size: 1.2rem;
+    line-height: 1.65;
+  }
+
+  .handprint h2 {
+    margin-top: 2.5rem;
+    font-size: 1.4rem;
+  }
+
+  .handprint__cta {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+</style>
